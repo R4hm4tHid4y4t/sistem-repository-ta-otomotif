@@ -18,6 +18,7 @@ const MENU: Record<string, { href: string; label: string }[]> = {
     { href: "/dashboard/admin/verifikasi", label: "Kelola Karya Ilmiah" },
     { href: "/dashboard/admin/unggah", label: "Unggah Karya (Alumni)" },
     { href: "/dashboard/admin/pengguna", label: "Kelola Pengguna" },
+    { href: "/dashboard/admin/reset-sandi", label: "Reset Kata Sandi" },
     { href: "/dashboard/admin/master-data", label: "Master Dosen" },
     { href: "/dashboard/admin/sdgs", label: "Kelola SDGs" },
     { href: "/dashboard/admin/ekspor", label: "Ekspor Excel" },

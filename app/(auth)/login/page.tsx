@@ -43,6 +43,9 @@ export default function LoginPage() {
           className="w-full rounded-lg border border-slate-300 px-3 py-2"
           required
         />
+        <div className="text-right">
+          <a href="/lupa-sandi" className="text-sm text-primary-700 hover:underline">Lupa kata sandi?</a>
+        </div>
         <button className="w-full rounded-lg bg-accent-500 py-2 font-medium text-white hover:bg-accent-600">Masuk</button>
       </form>
     </div>
